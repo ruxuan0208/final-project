@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ruxuan's Portfolio</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Space+Mono:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<!-- background ambience -->
+<audio id="bg-audio" loop>
+    <source src="amb.mp3" type="audio/mpeg">
+</audio>
+
+<body>
+
+    <section id="landing" class="screen active">
+
+        <h1 class="landing-title">MR X's<br><em>Archive</em></h1>
+        <p class="landing-sub">Comms Lab · Spring · 2026 · Metaverse </p>
+        <button id="start-btn" class="start-btn"><span>Enter →</span></button>
+    </section>
+
+    <nav id="scene-nav">
+        <div class="calendar-icon">
+            <span class="cal-top">CCC</span>
+            <span class="cal-bot">00</span>
+        </div>
+        <div class="nav-boxes">
+            <div class="nav-box active" data-target="p1"></div>
+            <div class="nav-box" data-target="p2"></div>
+            <div class="nav-box" data-target="p3"></div>
+            <div class="nav-box" data-target="p4"></div>
+        </div>
+        <button class="home-btn" data-target="hub">home</button>
+    </nav>
+
+    <section id="p1" class="screen custom-bg" style="background-image: url('p1_bg.png');">
+        <img src="crime-tape.png" class="p1-tape p1-tape-tl" alt="Tape">
+        <img src="crime-tape.png" class="p1-tape p1-tape-bl" alt="Tape">
+        <img src="crime-tape.png" class="p1-tape p1-tape-br" alt="Tape">
+
+        <a href="https://ruxuan0208.github.io/Project-1-Website/" target="_blank" class="project-link p1-board-btn">
+            <img src="project1.png" alt="Crime Board Button">
+        </a>
+    </section>
+
+    <section id="p2" class="screen custom-bg" style="background-image: url('p2_bg.png');">
+        <a href="https://ruxuan0208.github.io/Project-2-website/" target="_blank" class="project-link p2-earth-btn">
+            <img src="p2.png" alt="Earth Button">
+        </a>
+    </section>
+
+    <section id="p3" class="screen custom-bg" style="background-image: url('p3_bg.png');">
+        <a href="https://ruxuan0208.github.io/Project-3-website/" target="_blank" class="project-link p3-building-btn">
+            <img src="p3.png" alt="Building Button">
+        </a>
+    </section>
+
+    <section id="p4" class="screen p4-scene">
+
+        <!--wall -->
+        <div class="p4-wall">
+
+            <div class="p4-sticky-note"
+                style="background:#ffe066;left:6vw;top:10vh;transform:rotate(-3deg);color:#5a4200">
+                Final exam<br>in 7 days!<br>
+            </div>
+            <div class="p4-sticky-note"
+                style="background:#a8e6cf;left:18vw;top:11vh;transform:rotate(2deg);color:#1a4a30">
+                Study plan:<br>────────<br>Day 1: <br>Day 2: <br>Day 3:
+            </div>
+            <div class="p4-sticky-note"
+                style="background:#ffb3ba;left:30vw;top:12vh;transform:rotate(-1.5deg);color:#5a1a2a">
+                Don't forget<br>to sleep…<br><br>maybe.
+            </div>
+            <div class="p4-sticky-note"
+                style="background:#c8e6ff;left:42vw;top:10vh;transform:rotate(2.5deg);color:#1a3a5a">
+                Do NOT<br>procrastin-<br>ate!!<br>
+            </div>
+        </div>
+
+        <!--desk-->
+        <div class="p4-desk">
+
+            <img src="clock.png" class="p4-desk-clock" alt="Clock">
+
+            <a href="https://nadsb26.github.io/commslab-project4/" target="_blank" class="project-link p4-laptop-link">
+                <img src="laptop.png" alt="Laptop — click to open project">
+            </a>
+
+        </div>
+
+    </section>
+
+    <section id="hub" class="screen custom-bg" style="background-color: #fdfdfd;">
+        <div class="hub-container">
+            <p class="about-text top-left">Hi, I'm MRX, short for Ma RuXuan! I am a freshman majoring in Interactive
+                Media in NYU Abu Dhabi and welcome to my archive!</p>
+            <p class="about-text top-right">This archive stores works I've made or participated in for Communications
+                Lab where we use create immersive storytelling experience on web!  Have fun exploring! </p>
+            <p class="about-text bottom-left">I enjoy creating and engaging in creative crafts like photography,
+                editing, baking, etc. feel free to reach out to rm7425@nyu.edu if you want to chat!
+            </p>
+            <p class="about-text bottom-right">Fun fact: when I'm not creating (which is most of the time), I'm eating, sleeping, procrastinating, or
+                planning for some creative work. </p>
+            <div class="hub-center" id="hub-exit">Exit</div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
